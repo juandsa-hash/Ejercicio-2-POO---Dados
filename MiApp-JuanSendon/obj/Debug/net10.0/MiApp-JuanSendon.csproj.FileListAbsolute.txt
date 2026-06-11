@@ -1,0 +1,14 @@
+C:\Users\LAP07\source\repos\MiApp-JuanSendon\MiApp-JuanSendon\bin\Debug\net10.0\MiApp-JuanSendon.exe
+C:\Users\LAP07\source\repos\MiApp-JuanSendon\MiApp-JuanSendon\bin\Debug\net10.0\MiApp-JuanSendon.deps.json
+C:\Users\LAP07\source\repos\MiApp-JuanSendon\MiApp-JuanSendon\bin\Debug\net10.0\MiApp-JuanSendon.runtimeconfig.json
+C:\Users\LAP07\source\repos\MiApp-JuanSendon\MiApp-JuanSendon\bin\Debug\net10.0\MiApp-JuanSendon.dll
+C:\Users\LAP07\source\repos\MiApp-JuanSendon\MiApp-JuanSendon\bin\Debug\net10.0\MiApp-JuanSendon.pdb
+C:\Users\LAP07\source\repos\MiApp-JuanSendon\MiApp-JuanSendon\obj\Debug\net10.0\MiApp-JuanSendon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LAP07\source\repos\MiApp-JuanSendon\MiApp-JuanSendon\obj\Debug\net10.0\MiApp-JuanSendon.AssemblyInfoInputs.cache
+C:\Users\LAP07\source\repos\MiApp-JuanSendon\MiApp-JuanSendon\obj\Debug\net10.0\MiApp-JuanSendon.AssemblyInfo.cs
+C:\Users\LAP07\source\repos\MiApp-JuanSendon\MiApp-JuanSendon\obj\Debug\net10.0\MiApp-JuanSendon.csproj.CoreCompileInputs.cache
+C:\Users\LAP07\source\repos\MiApp-JuanSendon\MiApp-JuanSendon\obj\Debug\net10.0\MiApp-JuanSendon.dll
+C:\Users\LAP07\source\repos\MiApp-JuanSendon\MiApp-JuanSendon\obj\Debug\net10.0\refint\MiApp-JuanSendon.dll
+C:\Users\LAP07\source\repos\MiApp-JuanSendon\MiApp-JuanSendon\obj\Debug\net10.0\MiApp-JuanSendon.pdb
+C:\Users\LAP07\source\repos\MiApp-JuanSendon\MiApp-JuanSendon\obj\Debug\net10.0\MiApp-JuanSendon.genruntimeconfig.cache
+C:\Users\LAP07\source\repos\MiApp-JuanSendon\MiApp-JuanSendon\obj\Debug\net10.0\ref\MiApp-JuanSendon.dll
